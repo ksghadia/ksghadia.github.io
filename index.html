@@ -244,7 +244,7 @@ section { display: grid; gap: 26px; scroll-margin-top: 24px; }
 .arch-foot { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding-top: 8px; border-top: 1px dashed var(--line); color: var(--muted); }
 .arch-foot b { color: var(--ink); }
 .bench { display: grid; gap: 8px; justify-content: stretch; grid-template-columns: minmax(0, 1fr); }
-.bench-cells { display: grid; grid-template-columns: repeat(33, minmax(0, 1fr)); gap: 2px; }
+.bench-cells { display: grid; grid-template-columns: repeat(51, minmax(0, 1fr)); gap: 2px; }
 .bench-cells i { display: block; height: 18px; border-radius: 2px; background: var(--pass); opacity: 0.85; }
 .bench-cells i.f { background: var(--warn); }
 .bench-key { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px 12px; }
@@ -404,6 +404,24 @@ footer { color: var(--muted); font-size: 0.85rem; text-align: center; }
   .reveal.in .bench-cells i:nth-child(31) { animation-delay: 0.62s; }
   .reveal.in .bench-cells i:nth-child(32) { animation-delay: 0.64s; }
   .reveal.in .bench-cells i:nth-child(33) { animation-delay: 0.66s; }
+  .reveal.in .bench-cells i:nth-child(34) { animation-delay: 0.68s; }
+  .reveal.in .bench-cells i:nth-child(35) { animation-delay: 0.70s; }
+  .reveal.in .bench-cells i:nth-child(36) { animation-delay: 0.72s; }
+  .reveal.in .bench-cells i:nth-child(37) { animation-delay: 0.74s; }
+  .reveal.in .bench-cells i:nth-child(38) { animation-delay: 0.76s; }
+  .reveal.in .bench-cells i:nth-child(39) { animation-delay: 0.78s; }
+  .reveal.in .bench-cells i:nth-child(40) { animation-delay: 0.80s; }
+  .reveal.in .bench-cells i:nth-child(41) { animation-delay: 0.82s; }
+  .reveal.in .bench-cells i:nth-child(42) { animation-delay: 0.84s; }
+  .reveal.in .bench-cells i:nth-child(43) { animation-delay: 0.86s; }
+  .reveal.in .bench-cells i:nth-child(44) { animation-delay: 0.88s; }
+  .reveal.in .bench-cells i:nth-child(45) { animation-delay: 0.90s; }
+  .reveal.in .bench-cells i:nth-child(46) { animation-delay: 0.92s; }
+  .reveal.in .bench-cells i:nth-child(47) { animation-delay: 0.94s; }
+  .reveal.in .bench-cells i:nth-child(48) { animation-delay: 0.96s; }
+  .reveal.in .bench-cells i:nth-child(49) { animation-delay: 0.98s; }
+  .reveal.in .bench-cells i:nth-child(50) { animation-delay: 1.00s; }
+  .reveal.in .bench-cells i:nth-child(51) { animation-delay: 1.02s; }
   .reveal.in .rel:nth-child(1) { animation-delay: 0.05s; }
   .reveal.in .rel:nth-child(2) { animation-delay: 0.10s; }
   .reveal.in .rel:nth-child(3) { animation-delay: 0.15s; }
@@ -595,19 +613,19 @@ footer { color: var(--muted); font-size: 0.85rem; text-align: center; }
 
       <article class="proj">
         <div class="proj-main">
-          <span class="kind private">Personal · private repo</span>
+          <span class="kind private">Private repo</span>
           <h3>AI QA Engineer toolkit</h3>
-          <p>An agentic QA plugin for Claude Code that covers the QA lifecycle, from reading requirements to reporting metrics.</p>
-          <p class="result">5 specialist agents · 20 skills · 11 benchmark suites</p>
+          <p>An AI QA engineer built on Claude Code that covers the QA lifecycle, from requirement review to release sign-off.</p>
+          <p class="result">13 skills · 53 eval cases · 27 from real tickets</p>
           <div class="arch" aria-label="Toolkit architecture">
-            <div class="arch-row"><span class="lbl">entry</span><div class="nodes"><span class="node o">qa-engineer (orchestrator)</span></div></div>
+            <div class="arch-row"><span class="lbl">entry</span><div class="nodes"><span class="node o">slash command per QA job</span></div></div>
             <div class="arrow-down" aria-hidden="true">↓</div>
-            <div class="arch-row"><span class="lbl">agents</span><div class="nodes"><span class="node">designer</span><span class="node">reviewer</span><span class="node">automation</span><span class="node">bug analyst</span></div></div>
+            <div class="arch-row"><span class="lbl">skills</span><div class="nodes"><span class="node s">plan</span><span class="node s">design</span><span class="node s">bugs</span><span class="node s">verify</span><span class="node s">release</span><span class="node s">improve ↺</span></div></div>
             <div class="arrow-down" aria-hidden="true">↓</div>
-            <div class="arch-row"><span class="lbl">skills</span><div class="nodes"><span class="node s">understand</span><span class="node s">design</span><span class="node s">execute</span><span class="node s">report</span><span class="node s">improve ↺</span></div></div>
-            <div class="bench arch-foot" aria-label="Benchmark: 30 of 33 runs pass across 11 suites">
-              <div class="bench-key" style="width:100%"><span>benchmarks · 11 suites × 3 runs</span><span><b>30 / 33</b> pass</span></div>
-              <div class="bench-cells" style="width:100%"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="f"></i><i class="f"></i><i class="f"></i></div>
+            <div class="arch-row"><span class="lbl">uses</span><div class="nodes"><span class="node">knowledge base</span><span class="node">Playwright scripts</span><span class="node">MCP tools</span></div></div>
+            <div class="bench arch-foot" aria-label="Evals: 48 of 51 cases run pass">
+              <div class="bench-key" style="width:100%"><span>evals · latest run of each case</span><span><b>48 / 51</b> pass</span></div>
+              <div class="bench-cells" style="width:100%"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="f"></i><i class="f"></i><i class="f"></i></div>
               <div class="bench-key" style="width:100%"><span><i style="background:var(--pass)"></i>pass</span><span><i style="background:var(--warn)"></i>not yet passing</span></div>
             </div>
           </div>
@@ -615,10 +633,10 @@ footer { color: var(--muted); font-size: 0.85rem; text-align: center; }
         <div class="proj-side">
           <span class="label">How it works</span>
           <ul>
-            <li><b>Agents:</b> test case designer, test case reviewer, QA engineer, test automation engineer and bug analyst.</li>
-            <li><b>Skills:</b> requirement review, Xray test case design, browser test execution, bug triage, regression scoping and QA metrics.</li>
-            <li><b>Quality:</b> 11 benchmark suites with planted bugs (30 of 33 runs pass) plus a self-improving lessons loop.</li>
-            <li><b>Safety:</b> git hooks scan every commit so credentials and company data never enter the repo.</li>
+            <li><b>Skills:</b> requirement review, test planning and design, bug analysis, fix and feature verification, regression and release sign-off.</li>
+            <li><b>Evals:</b> 53 cases with known answers, 27 of them from real past tickets. 48 of the 51 run so far pass.</li>
+            <li><b>Learning:</b> after each session, lessons are found, backed up and logged, then added to its skills and knowledge.</li>
+            <li><b>Safety:</b> new tickets and comments wait for my approval, and every verdict needs evidence.</li>
           </ul>
           <div class="tags"><span class="tag">Claude Code</span><span class="tag">MCP</span><span class="tag">Python</span><span class="tag">Evals</span></div>
           <p class="note">Code is private. <a href="https://github.com/ksghadia/ai-qa-engineer-showcase" target="_blank" rel="noopener">View the architecture and structure on GitHub</a>, or ask me for a live demo.</p>
@@ -865,7 +883,7 @@ footer { color: var(--muted); font-size: 0.85rem; text-align: center; }
     { id: 'projects', chip: 'Projects', q: 'What projects have you built?', next: ['ai', 'fit'],
       keys: ['toolkit', 'plugin', 'project', 'projects', 'side', 'eval', 'benchmark', 'portfolio', 'site', 'website', 'github', 'built'],
       a: '<ul><li><b>QA release agents</b> (work, internal): bug verifier, spec-driven web tester and Android checks over adb, backed by a regression suite of 44 tests.</li>' +
-         '<li><b>AI QA Engineer toolkit</b> (personal, private repo): a Claude Code plugin with 5 specialist agents and 20 skills, eval benchmarks and a self-improving lessons loop. <a href="https://github.com/ksghadia/ai-qa-engineer-showcase" target="_blank" rel="noopener">See its architecture</a>.</li>' +
+         '<li><b>AI QA Engineer toolkit</b> (private repo): 13 Claude Code skills from requirement review to release sign-off, 53 eval cases and a self-improving lessons loop. <a href="https://github.com/ksghadia/ai-qa-engineer-showcase" target="_blank" rel="noopener">See its architecture</a>.</li>' +
          '<li><b>This portfolio</b> (open source): answers from my CV with no backend. <a href="https://github.com/ksghadia/ksghadia.github.io" target="_blank" rel="noopener">See the code</a>.</li></ul>' +
          '<p><a href="#projects">Jump to the Projects section</a></p>' },
     { id: 'experience', chip: 'Experience', q: 'What is your experience?', next: ['lead', 'edu'],
