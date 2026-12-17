@@ -8,12 +8,12 @@ A one-page portfolio you can ask questions. I'm a Senior SDET who builds AI QA a
 
 ## Features
 
-- **Live test run.** The hero plays a CI-style run of my career numbers, ticking each check green and ending in PASSED, with a re-run button.
+- **Live test run.** The hero plays a CI-style run of my career highlights, ticking each check green and ending in PASSED, with a re-run button.
 - **Ask box.** Type a question or tap a topic chip. Answers are prewritten from my CV and picked by keyword matching; each shows its source and suggests two follow-up questions.
-- **Honest gaps.** Questions about tools I haven't used (for example Selenium, Java or Docker) get a clear "not on my CV" answer instead of a near match.
+- **Honest gaps.** Questions about tools I haven't used (for example Selenium, TypeScript or Docker) get a clear "not on my CV" answer instead of a near match.
 - **Recruiter basics.** Download CV, LinkedIn and copy-email buttons in the hero, and a notice-period answer.
-- **Sections.** Impact numbers (count up on scroll), results at work, projects, experience, skills, education and contact.
-- **Motion with restraint.** Sections fade in and numbers count up, all from a visible resting state and switched off for visitors who prefer reduced motion.
+- **Sections.** Impact highlights, results at work, projects, experience, skills, education and contact.
+- **Motion with restraint.** Sections fade in from a visible resting state and switched off for visitors who prefer reduced motion.
 - **Light and dark themes.** Follows the system setting, with a toggle that is remembered per visitor.
 - **Link preview.** `og.png` gives a proper card when the link is shared on LinkedIn, WhatsApp or Slack.
 
@@ -58,7 +58,7 @@ Then open http://localhost:8000.
 2. Preview locally (see above) and try a few questions in the ask box.
 3. Commit and push to `main`. GitHub Pages republishes in about a minute.
 
-When the CV changes, replace `Kishan_Ghadiya_Senior_SDET.pdf` with the new public version and update any numbers in `index.html` and the `KB` answers so all three stay in sync.
+When the CV changes, replace `Kishan_Ghadiya_Senior_SDET.pdf` with the new public version and update the matching details in `index.html` and the `KB` answers so all three stay in sync.
 
 ## Privacy
 
